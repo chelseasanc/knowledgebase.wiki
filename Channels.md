@@ -1,0 +1,1 @@
+"Channel" is a blanket term for any service we connect, whether it's social media, SaaS, or an internal app. 
