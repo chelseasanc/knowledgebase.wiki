@@ -1,3 +1,5 @@
+###Channels Overview
+
 **Channel** is a blanket term for any service we connect; whether it's a social media platform, SaaS, or an internal app. Azuqua is the only service that lets non-technical users integrate as many Channels as they would like in one process. The platform interacts with Channels by making calls to the API. For each Channel, this interaction can be broken down into two types: Events and Actions. 
 
 **Events** trigger Flõs. When they build a Flõ, users choose the Channel they want to monitor and the specific Event in that Channel that will start the Flõ (like a new tweet, or an update to a lead record). Once the Flõ is saved and activated, Azuqua checks that Channel periodically for updates (every 15 minutes on the Personal Plan, every 5 minutes on the Professional Plan, and a custom interval for Enterprise users). If we see the Event has occured, we start the Flõ. This counts as a transaction. 
