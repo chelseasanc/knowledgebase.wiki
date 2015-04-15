@@ -1,6 +1,5 @@
 ## Getting Started
 ## Channels
 ## Functions
-## Account Management
-## Organizations
+## Accounts and Organizations
 ## Developer Docs
