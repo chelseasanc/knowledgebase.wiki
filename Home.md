@@ -1,1 +1,1 @@
-Welcome to the knowledgebase wiki!
+Welcome to the Azuqua Internal Wiki. 
