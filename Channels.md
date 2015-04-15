@@ -49,5 +49,5 @@
 
 ###Channels in Development
 
-###Channels in the Pipeline
+###Channels in Pipeline
 
