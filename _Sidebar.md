@@ -1,5 +1,5 @@
-## Getting Started
-## Channels
-## Functions
-## Accounts/Organizations
-## Developer Docs
+### Getting Started
+### Channels
+### Functions
+### Accounts/Organizations
+### Developer Docs
