@@ -7,6 +7,45 @@
 **Actions** are steps you can take in a Channel following the starting Event. Posting to social media, adding a subscriber to a list, deleting a line from a spreadsheet--these are all Actions. Users can chain together as many Actions as they want, in any Channel. The Actions they can take with Azuqua are defined by the capabilities of the Channel's API. 
 
 ###Channels in Production
+* Acumatica
+* Amazon S3
+* Azure Table Storage
+* Bing
+* Chatter
+* Dropbox
+* Eventbrite
+* Facebook
+* FullContact
+* Github
+* Gmail
+* Google Alerts
+* Google Sheets
+* HTTP
+* HubSpot
+* HP IDOL OnDemand
+* Jira
+* Lighthouse
+* LinkedIn
+* MailChimp
+* Mandrill
+* Marketo
+* Microsoft Dynamics CRM
+* Office 365 Calendar
+* Office 365 Contact
+* Office 365 Mail
+* Pipedrive
+* Reddit
+* Salesforce
+* SendGrid
+* SharePoint
+* Smartsheet
+* Trello
+* Twilio
+* Twitter
+* Visual Studio Online
+* Workfront
+* Yammer
+* Zendesk
 
 ###Channels in Development
 
