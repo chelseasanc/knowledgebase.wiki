@@ -4,3 +4,5 @@ Welcome to the Azuqua Internal Wiki. The purpose of this Wiki is to help new emp
 2. Use numbered lists when order is important, such step-by-step processes or guidelines (you're reading an example right now). Use bullet points when order is not as important, such as the Events associated with a Channel. 
 3. Capitalize Event, Action, Flõ, and Channel. Action and Event titles should be in title case and surrounded by quotes when mentioned in a sentence, like the Acumatica "Update Record" Action.
 4. Divide long articles into sections. Section headers should be h2, sub-headers should be h1. 
+
+The Technical Documentation Department reserves the right to edit/undo any changes made to the Wiki. 
